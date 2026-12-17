@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nova Studio - Landing Page</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-inner">
+      <a href="#home" class="logo">Nova<span>Studio</span></a>
+      <nav class="nav">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>We Build Digital Experiences</h1>
+      <p>Nova Studio helps brands grow with modern websites, clean design, and smart marketing.</p>
+      <a href="#contact" class="btn">Get Started</a>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="about-inner">
+      <div class="about-image">
+        <img src="images/about.jpg" alt="Our team at work">
+      </div>
+      <div class="about-card">
+        <h2>About Us</h2>
+        <p>Nova Studio is a creative digital agency. We combine design, development, and marketing to turn ideas into websites that people enjoy using.</p>
+        <a href="#services" class="btn">Read More</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="services-inner">
+      <h2 class="section-title">Our Services</h2>
+      <div class="cards">
+        <div class="service-card">
+          <img src="images/service1.jpg" alt="Web design">
+          <h3>Web Design</h3>
+          <p>Beautiful and simple designs that match your brand and attract visitors.</p>
+          <a href="#contact" class="btn">Learn More</a>
+        </div>
+        <div class="service-card">
+          <img src="images/service2.jpg" alt="Web development">
+          <h3>Web Development</h3>
+          <p>Fast and reliable websites built with clean and modern code.</p>
+          <a href="#contact" class="btn">Learn More</a>
+        </div>
+        <div class="service-card">
+          <img src="images/service3.jpg" alt="Digital marketing">
+          <h3>Digital Marketing</h3>
+          <p>Smart campaigns that bring your business to the right audience.</p>
+          <a href="#contact" class="btn">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <h2 class="section-title">Contact Us</h2>
+      <form class="contact-form" action="#" method="post">
+
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="example@email.com" required>
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="01xxxxxxxxx">
+
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject" placeholder="What is this about?">
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" placeholder="Write your message here"></textarea>
+
+        <button type="submit" class="btn">Submit</button>
+
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <h3 class="footer-logo">Nova<span>Studio</span></h3>
+    <div class="social">
+      <a href="https://facebook.com" class="social-link">Facebook</a>
+      <a href="https://instagram.com" class="social-link">Instagram</a>
+      <a href="https://linkedin.com" class="social-link">LinkedIn</a>
+    </div>
+    <p class="copyright">&copy; 2026 Nova Studio. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
